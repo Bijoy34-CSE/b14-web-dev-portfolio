@@ -1,0 +1,386 @@
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Open Sans", sans-serif;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Common button styles */
+.common-btn {
+    background-color: #FD6E0A;
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 22px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.outline-btn {
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 22px;
+    color: orange;
+    border: 1px solid orange;
+    cursor: pointer;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+nav {
+
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0px;
+}
+
+.logo {
+    font-size: 32px;
+
+    font-weight: bold;
+}
+
+.logo-r {
+    color: #FD6E0A;
+}
+
+ul {
+
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 10px;
+    align-items: center;
+}
+
+ul li a {
+    text-decoration: none;
+}
+
+/* Hero section styles */
+.hero-parent-root {
+    background-color: #fff8f3;
+}
+
+.hero-parent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff8f3;
+}
+
+.hero-left-p-1 {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.hero-left h2 {
+    font-weight: bold;
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.hero-left-btn-parent {
+    margin-top: 20px;
+    display: flex;
+    gap: 12px;
+}
+
+.hero-left {
+    max-width: 480px;
+}
+
+.hero-right img {
+    max-width: 420px;
+}
+
+/* About us css */
+.about-parent {
+    background-color: #fff8f3;
+    margin: 70px auto;
+    border-radius: 10px;
+    padding: 75px;
+    text-align: center;
+}
+
+.about-parent p {
+    margin: 10px 0;
+}
+
+.about-box-parent {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.about-box-parent .box {
+    background-color: #fff8f3;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+/* what i do section CSS */
+.what-i-do-parent {
+    margin: 60px auto;
+    text-align: center;
+
+}
+.what-i-do-card-container{
+margin-top: 30px;
+display: flex;
+justify-content: space-between;
+gap: 8px;
+}
+.what-i-do-card-container .what-i-do-card{
+    border: 2px solid #FD6E0A;
+    padding: 8px;
+    border-radius: 10px;
+    text-align: left;
+}
+.what-i-do-card-container .what-i-do-card h2{
+    margin: 10px 0;
+}
+.what-i-do-card-container .what-i-do-card p{
+    color: #757575;
+    font-size: 15px;
+}
+
+/* Resume Summary section CSS */
+.resume-parent {
+    margin: 60px auto;
+    text-align: center;
+}
+
+.resume-col-parent {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    margin-top: 40px;
+    text-align: left;
+}
+
+.resume-col {
+    flex: 1;
+}
+
+.resume-col h3 {
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.resume-item {
+    padding: 14px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.resume-item:last-child {
+    border-bottom: none;
+}
+
+.resume-item h4 {
+    font-size: 17px;
+    margin-bottom: 4px;
+}
+
+.resume-meta {
+    color: #FD6E0A;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.resume-desc {
+    color: #757575;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.resume-btn-parent {
+    margin-top: 34px;
+}
+
+.resume-btn-parent .common-btn {
+    font-size: 16px;
+    padding: 12px 26px;
+}
+
+/* My Amazing Works section CSS */
+.works-parent {
+    margin: 60px auto;
+    text-align: center;
+}
+
+.works-grid {
+    margin-top: 34px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 220px);
+    gap: 12px;
+}
+
+.work-item {
+    border-radius: 10px;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.3s ease;
+}
+
+.work-item:hover {
+    transform: translateY(-4px);
+}
+
+.work-1 { background: linear-gradient(135deg, #a8d8f0, #6fb7e8); }
+.work-2 { grid-row: span 2; background: linear-gradient(135deg, #f5d9c8, #eab99e); }
+.work-3 { background: linear-gradient(135deg, #c9b6f5, #8a6fd8); }
+.work-4 { background: linear-gradient(135deg, #f6a97a, #f47c4f); }
+.work-5 { background: linear-gradient(135deg, #f6c6d9, #e685a8); }
+.work-6 { grid-row: span 2; background: linear-gradient(135deg, #8ec8e8, #b98cf0); }
+
+/* Lets Connect section CSS */
+.connect-parent-root {
+    background-color: #fff8f3;
+    margin-top: 60px;
+}
+
+.connect-parent {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    padding: 70px 0;
+}
+
+.connect-left,
+.connect-right {
+    flex: 1;
+}
+
+.connect-left h2,
+.connect-right h2 {
+    margin-bottom: 14px;
+}
+
+.connect-left p {
+    color: #757575;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.social-icons {
+    display: flex;
+    gap: 12px;
+}
+
+.social-icons a {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    color: #FD6E0A;
+    border-radius: 50%;
+    text-decoration: none;
+    border: 1px solid #FD6E0A;
+    transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+    background-color: #FD6E0A;
+    color: white;
+}
+
+.connect-right form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.form-row {
+    display: flex;
+    gap: 14px;
+}
+
+.connect-right input,
+.connect-right textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #e2d5c8;
+    font-family: "Open Sans", sans-serif;
+    font-size: 15px;
+    resize: none;
+}
+
+.connect-right input:focus,
+.connect-right textarea:focus {
+    outline: 2px solid #FD6E0A;
+}
+
+.connect-right .common-btn {
+    align-self: flex-start;
+    font-size: 16px;
+    padding: 12px 26px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .container {
+        padding: 0 20px;
+    }
+
+    .hero-parent {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 0;
+    }
+
+    .hero-left-btn-parent {
+        justify-content: center;
+        display: flex;
+        gap: 10px;
+    }
+
+    .about-box-parent {
+        flex-direction: column;
+    }
+
+    .what-i-do-card-container {
+        flex-direction: column;
+    }
+
+    .resume-col-parent {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .works-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 180px);
+    }
+
+    .connect-parent {
+        flex-direction: column;
+    }
+
+    .form-row {
+        flex-direction: column;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
